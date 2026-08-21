@@ -85,7 +85,7 @@ cd eco-learning
 
 Copia el contenido de [`eco.md`](./eco.md) y pegalo como instrucciones personalizadas
 
-- **ChatGTP:** crea un Custom GTP y pegalo en el campo "Instructions"
+- **ChatGPT:** crea un Custom GTP y pegalo en el campo "Instructions"
 - **Gemini:** crea un Gem y pegalo en "Instrucciones"
 - **Cualquier otro:** pegalo al inicio de la conversación, en cuanto antes mejor.
 
